@@ -50,7 +50,7 @@ public class PortalController {
    @GetMapping(value = "DeleteById")
     private ResponseEntity<String> deletePortalById(@RequestParam int id){
         portalService.deletePortalById(id);
-        return ResponseEntity.ok("Deleted successfully");
+        return ResponseEntity.ok("Deleted");
    }
 
 
